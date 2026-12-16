@@ -1,0 +1,8 @@
+.git
+.venv
+__pycache__
+*.pyc
+downloads/
+static/soundtrack.apk
+*.log
+*.png.png
