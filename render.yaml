@@ -1,0 +1,13 @@
+services:
+  - type: web
+    name: soundtrack
+    runtime: docker
+    plan: free
+    region: singapore
+    dockerfilePath: ./Dockerfile
+    healthCheckPath: /api/sources
+    envVars:
+      - key: MUSICDL_DOWNLOAD_DIR
+        value: /app/downloads
+      - key: HOST
+        value: 0.0.0.0
